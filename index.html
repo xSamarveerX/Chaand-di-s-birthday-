@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b35">
+<title>For Chandni Dii 🩵</title>
+<style>
+:root{--night:#07182e;--blue:#0d2a49;--cyan:#9cecff;--soft:#d8f7ff;--white:#f4fbff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#17456a 0%,var(--night) 52%,#040d1c 100%);color:var(--white);font-family:Georgia,"Times New Roman",serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#d7faff88 1px,transparent 1px),radial-gradient(#8ceaff55 1px,transparent 1px);background-size:80px 80px,137px 137px;background-position:0 0,32px 45px;opacity:.35}
+.wrap{width:min(900px,92%);margin:auto;position:relative}.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;color:#bcefff;font-size:14px;letter-spacing:.08em}.heart{color:#9cecff}.page{display:none;min-height:78vh;padding:40px 0 60px;animation:fade .45s ease}.page.active{display:flex;align-items:center}.content{width:100%;text-align:center}.eyebrow{color:#9cecff;letter-spacing:.18em;text-transform:uppercase;font:12px Arial,sans-serif}.title{font-size:clamp(35px,7vw,68px);font-weight:normal;line-height:1.08;margin:18px 0}.sub{font-size:clamp(16px,3vw,21px);line-height:1.7;color:#c9e6f4;max-width:620px;margin:15px auto}.art{width:min(650px,100%);border-radius:20px;border:1px solid #9cecff33;box-shadow:0 0 45px #4ad8ff22;display:block;margin:28px auto}.btn{border:1px solid #9cecff88;background:#9cecff12;color:#e8fbff;padding:13px 22px;border-radius:30px;font-size:15px;cursor:pointer;transition:.2s;margin:8px}.btn:hover{background:#9cecff25;transform:translateY(-2px)}.navrow{display:flex;justify-content:space-between;gap:12px;margin-top:30px}.card{background:#b9efff0c;border:1px solid #9cecff26;border-radius:20px;padding:25px;margin:22px auto;max-width:650px}.letter{text-align:left;line-height:1.9;font-size:18px;color:#e0f5ff;white-space:pre-line}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;max-width:680px;margin:25px auto}.gallery img{width:100%;height:300px;object-fit:cover;border-radius:16px;border:1px solid #9cecff33}.song{display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left}.song small{color:#b5dbe9;display:block;margin-top:5px}.music-note{font-size:24px;color:var(--cyan)}.footer{text-align:center;padding:20px;color:#8bb8ca;font:12px Arial,sans-serif}.progress{height:2px;background:#9cecff22;border-radius:2px;overflow:hidden;margin:10px 0 0}.progress span{display:block;height:100%;background:#9cecff;width:14%;transition:width .3s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@media(max-width:550px){.page{min-height:75vh;padding:20px 0}.art{border-radius:13px}.letter{font-size:16px}.gallery img{height:250px}.navrow{margin-top:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><span>🌙 a little universe</span><span class="heart">for Chandni Dii 🩵</span></header>
+<div class="progress"><span id="progress"></span></div>
+
+<section class="page active" id="p1"><div class="content">
+<div class="eyebrow">a birthday surprise</div>
+<h1 class="title">Happy Birthday,<br>Chandni Dii 🩵</h1>
+<p class="sub">A little universe made with love, just for you.</p>
+<img class="art" src="assets/moonlight-birthday-art.png" alt="Dreamy moonlit birthday illustration of the two siblings with a crown and cyan butterflies">
+<button class="btn" onclick="go(2)">Come into your little universe ✨</button>
+</div></section>
+
+<section class="page" id="p2"><div class="content">
+<div class="eyebrow">the one and only</div><h1 class="title">Princess Noor Jahan 👑</h1>
+<p class="sub">My Dampak. My Diii. The queen of this little universe.</p>
+<div class="card"><p class="sub">Some people become family without sharing a home, a surname, or even the same country.</p><p class="sub">You became my sister simply by being you. 🩵</p></div>
+<button class="btn" onclick="go(3)">A little letter for you 💌</button>
+</div></section>
+
+<section class="page" id="p3"><div class="content">
+<div class="eyebrow">from your brother, with love</div><h1 class="title">A letter for my Diii</h1>
+<div class="card letter">Happy birthday, Chandni dii. 🩵
+
+I wish I could be there today to celebrate with you, give you a big hug, and see that beautiful smile in person. Even though miles keep us apart, you have a place in my heart that distance could never touch.
+
+You mean more to me than I can ever explain properly. I pray this new year of your life brings you peace, good health, happiness, and every beautiful thing you deserve.
+
+Keep smiling, keep shining, and never forget how loved you are.
+
+Happy birthday, my Princess Noor Jahan. Always your brother. 🩵</div>
+<button class="btn" onclick="go(4)">Some little memories 📷</button>
+</div></section>
+
+<section class="page" id="p4"><div class="content">
+<div class="eyebrow">a little photo corner</div><h1 class="title">My favourite Noor 🩵</h1>
+<p class="sub">We may not have a photo together yet, but these are still precious to me.</p>
+<div class="gallery"><img src="assets/chandni-portrait.webp" alt="Chandni portrait"><img src="assets/chandni-full.webp" alt="Chandni in a traditional outfit"><img src="assets/samar-photo.jpg" alt="Samar at a train station"></div>
+<button class="btn" onclick="go(5)">Songs that remind me of you 🎶</button>
+</div></section>
+
+<section class="page" id="p5"><div class="content">
+<div class="eyebrow">a tiny soundtrack for us</div><h1 class="title">Songs for my Diii 🎶</h1>
+<p class="sub">Some songs say the things our hearts don't know how to explain.</p>
+<div class="card">
+<div class="song"><div><strong>Alfaz</strong><small>Our little song</small></div><span class="music-note">♪</span></div>
+<hr style="border:0;border-top:1px solid #9cecff22;margin:20px 0">
+<div class="song"><div><strong>Tainu Sang Rakha</strong><small>For my sister, always</small></div><span class="music-note">♫</span></div>
+<hr style="border:0;border-top:1px solid #9cecff22;margin:20px 0">
+<div class="song"><div><strong>A song sung by me</strong><small>Coming soon… hehe 🎤</small></div><span class="music-note">🩵</span></div>
+</div>
+<p class="sub" style="font-size:14px">We'll add playable audio here once you share the song files or recording.</p>
+<button class="btn" onclick="go(6)">One last little wish 🌙</button>
+</div></section>
+
+<section class="page" id="p6"><div class="content">
+<div class="eyebrow">from far away, with all my heart</div><h1 class="title">May your year be full of light 🩵</h1>
+<p class="sub">Tomorrow, I'll pray for you at the mandir—and share food and cake with 20 children in your name. I hope the love and happiness you deserve find their way back to you a hundredfold.</p>
+<div class="card"><p class="sub">No matter how many miles are between us…</p><h2 style="font-weight:normal;color:#9cecff">you're always my Diii.</h2><p class="sub">Happy Birthday, Princess Noor Jahan 👑</p></div>
+<p class="eyebrow">under the same moon 🌙</p>
+<button class="btn" onclick="go(1)">Read it all again 🩵</button>
+</div></section>
+
+<div class="navrow"><button class="btn" id="back" onclick="go(current-1)">← Back</button><button class="btn" id="next" onclick="go(current+1)">Next →</button></div>
+<div class="footer">made with love, for my Chandni Dii 🩵</div>
+</div>
+<script>
+let current=1;const total=6;
+function go(n){if(n<1)n=1;if(n>total)n=total;document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('p'+n).classList.add('active');current=n;document.getElementById('back').style.visibility=n===1?'hidden':'visible';document.getElementById('next').style.visibility=n===total?'hidden':'visible';document.getElementById('progress').style.width=(n/total*100)+'%';window.scrollTo({top:0,behavior:'smooth'});}
+go(1);
+</script>
+</body>
+</html>
